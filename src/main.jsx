@@ -176,7 +176,7 @@ function App() {
               <span className="time-display">{formatTime(now)}</span>
             </div>
 
-            <h1>Modifier Reset Tracker</h1>
+            <h1>Modifier Tracker</h1>
 
             <a className="credit">
               Made by: {""}

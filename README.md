@@ -1,17 +1,44 @@
-# TDS-Tracker
+# 🎮 TDS Modifier Tracker
 
-## Vercel Deployment
+A simple and lightweight **Modifier Tracker** for Roblox games inspired by **Tower Defense Simulator**. This project allows players to easily keep track of active game modifiers during a match.
 
-This project uses Vite and can be deployed on Vercel with the following configuration:
+## ✨ Features
 
-- Build Command: `npm run build`
-- Output Directory: `dist`
+- 📋 Displays all active modifiers
+- ⚡ Clean and easy-to-read interface
+- 🔄 Updates modifiers automatically
+- 🎯 Designed for modifier-based game modes
+- 📱 Lightweight and optimized
 
-A `vercel.json` file is included at the project root to ensure static build routing works correctly.
+## 📌 Supported Modifiers
 
-To deploy:
+- 🏃 Speedy Enemies
+- 🪟 Glass
+- ☣️ Quarantine
+- 🌫️ Fog
+- 💡 Limitation Makes Creativity
+- 🦅 Flying Enemies
+- 🔒 Jailed Towers
+- 💥 Exploding Enemies
+- 💰 Inflation
+- 🤝 Committed
+- 👻 Hidden Enemies
+- 💸 Broke
+- ❤️ Healthy Enemies
 
-1. Install dependencies: `npm install`
-2. Deploy with Vercel CLI: `npx vercel --prod`
+## 📷 Preview
 
-If you prefer the Vercel dashboard, connect the repository and use the same build settings.
+![Modifier List](preview.png)
+
+## 🚀 Future Plans
+
+- Difficulty colors
+- Notifications
+- Mobile UI improvements
+- Strategy
+
+## 📜 License
+
+This project is open source. Feel free to modify and use it in your own Roblox games.
+
+---
