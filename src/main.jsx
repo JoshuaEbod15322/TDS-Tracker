@@ -196,10 +196,10 @@ function DisclaimerModal({ onClose }) {
           <div className="disclaimer-note">
             <span className="disclaimer-note-icon">📌</span>
             <span>
-              Dont forget to follow:{" "}
+              Don't forget to follow:{" "}
               <a
-                href="https://www.roblox.com/users/1298550855/profile"
                 className="disclaimer-note-link"
+                href="https://www.roblox.com/users/1298550855/profile"
               >
                 GrianTitan
               </a>
@@ -248,6 +248,8 @@ function App() {
               <a
                 className="eyebrow"
                 href="https://www.roblox.com/games/3260590327/Tower-Defense-Simulator"
+                target="_blank"
+                rel="noreferrer"
               >
                 Tower Defense Simulator
               </a>
@@ -261,11 +263,6 @@ function App() {
               <a
                 className="credit-link"
                 href="https://www.roblox.com/users/1298550855/profile"
-<<<<<<< HEAD
-=======
-                target="_blank"
-                rel="noreferrer"
->>>>>>> 952ce29a869cf6754bc5adeae02b3a3469d98050
               >
                 GrianTitan
               </a>
