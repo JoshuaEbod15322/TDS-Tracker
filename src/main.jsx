@@ -261,6 +261,11 @@ function App() {
               <a
                 className="credit-link"
                 href="https://www.roblox.com/users/1298550855/profile"
+<<<<<<< HEAD
+=======
+                target="_blank"
+                rel="noreferrer"
+>>>>>>> 952ce29a869cf6754bc5adeae02b3a3469d98050
               >
                 GrianTitan
               </a>
