@@ -152,7 +152,7 @@ h1 {
   display: flex;
   align-items: center;
   gap: 16px;
-  margin-bottom: 14px;
+  margin-bottom: 8px;
 }
 
 .modifier-image {
@@ -174,7 +174,7 @@ h1 {
 .current-copy h2 {
   margin-bottom: 14px;
   color: #17639f;
-  font-size: clamp(2.4rem, 7vw, 5rem);
+  font-size: clamp(1.25rem, 7vw, 3rem);
   line-height: 0.98;
 }
 
@@ -278,34 +278,233 @@ h1 {
   min-width: 0;
 }
 
-@media (max-width: 760px) {
-  .app-shell {
-    padding: 24px 14px;
-  }
+/* ── Disclaimer button ── */
 
-  .current-panel {
-    grid-template-columns: 1fr;
-  }
-
-  .current-copy,
-  .countdown {
-    min-height: 150px;
-  }
-
-  .section-title {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
-  .timeline {
-    grid-template-columns: 1fr;
-  }
-
-  .current-name {
-    align-items: flex-start;
-    flex-direction: column;
-  }
+.disclaimer-btn-wrap {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
 }
+
+.disclaimer-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 22px;
+  border: 1.5px solid rgba(200, 130, 20, 0.35);
+  border-radius: 8px;
+  background: #fffbf2;
+  color: #9a6500;
+  font-size: 0.88rem;
+  font-weight: 750;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    box-shadow 0.15s;
+}
+
+.disclaimer-btn:hover {
+  background: #fff3d6;
+  box-shadow: 0 4px 14px rgba(180, 120, 0, 0.1);
+}
+
+/* ── Modal ── */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(18, 24, 32, 0.52);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 20px;
+}
+
+.modal-box {
+  width: min(500px, 100%);
+  border: 1px solid rgba(29, 45, 61, 0.12);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 28px 72px rgba(18, 24, 32, 0.2);
+  overflow: hidden;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 22px 14px;
+  border-bottom: 1px solid rgba(29, 45, 61, 0.08);
+  background: #fffbf2;
+}
+
+.modal-header h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 800;
+  color: #7a4f00;
+}
+
+.modal-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: #9a7030;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.12s;
+}
+
+.modal-close:hover {
+  background: #fff0cc;
+}
+
+.modal-body {
+  padding: 22px 24px 8px;
+}
+
+.disclaimer-text {
+  color: #3d4a57;
+  font-size: 0.93rem;
+  line-height: 1.65;
+  margin-bottom: 14px;
+}
+
+.disclaimer-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 18px;
+  margin-bottom: 6px;
+  padding: 12px 16px;
+  border: 1px solid rgba(200, 130, 20, 0.25);
+  border-radius: 8px;
+  background: #fffbf0;
+  color: #5a4010;
+  font-size: 0.88rem;
+  font-weight: 650;
+}
+
+.disclaimer-note-link {
+  color: #9a6500;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.disclaimer-note-icon {
+  font-size: 1rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.disclaimer-follow {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.disclaimer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.disclaimer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: 750;
+  text-decoration: none;
+  transition: opacity 0.15s;
+}
+
+.disclaimer-link:hover {
+  opacity: 0.8;
+}
+
+.disclaimer-link.roblox {
+  background: #e8e8e8;
+  color: #1a1a1a;
+}
+
+.disclaimer-link.discord {
+  background: #5865f2;
+  color: #fff;
+}
+
+.modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px 20px;
+}
+
+.modal-footer-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition:
+    opacity 0.15s,
+    transform 0.15s;
+}
+
+.footer-icon-link:hover {
+  opacity: 0.82;
+  transform: translateY(-1px);
+}
+
+.footer-icon-link.roblox {
+  background: #e8e8e8;
+  color: #1a1a1a;
+}
+
+.footer-icon-link.discord {
+  background: #5865f2;
+  color: #fff;
+}
+
+.footer-icon-link svg {
+  width: 18px;
+  height: 18px;
+}
+
+.btn-got-it {
+  padding: 9px 26px;
+  border: none;
+  border-radius: 8px;
+  background: #e8a020;
+  color: #fff;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-got-it:hover {
+  background: #c98010;
+}
+
+/* ── Responsive ── */
 
 @media (max-width: 760px) {
   .app-shell {
