@@ -182,11 +182,11 @@ function App() {
               Made by: {""}
               <a
                 className="credit-link"
-                href="https://www.roblox.com/users/121717308/profile"
+                href="https://www.roblox.com/users/1298550855/profile"
                 target="_blank"
                 rel="noreferrer"
               >
-                Joskie1478
+                GrianTitan
               </a>
             </a>
           </div>
